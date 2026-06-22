@@ -1,0 +1,5 @@
+allowBuilds:
+  '@scarf/scarf': false
+  core-js: false
+  protobufjs: false
+  sharp: false
